@@ -32,7 +32,7 @@ The purpose of the Pi is to communicate serially with the microcontroller, recei
 
 Software on the Pi is written in Python, is event-driven, and uses the [multi-processing](https://docs.python.org/3/library/multiprocessing.html) module from python.
 
-# WebSocket Server
+# [WebSocket Server](https://github.com/UVic-Environmental-Engineering-Club/USV-Server)
 
 The WebSocket ([Socket.io](https://socket.io)) Server using [express](http://expressjs.com) is written in Typescript and is intended to be very minimalistic. It simply authenticates the boat and ground station when they are connected and keeps logs of data. The server will relay information from the USV and ground station and vice versa.
 
